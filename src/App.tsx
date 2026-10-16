@@ -380,7 +380,10 @@ const Footer = () => (
     <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
       <div className="flex items-center gap-2"><span className="text-brand-accent font-black text-lg rotate-45">古</span><span className="font-mono font-bold text-lg uppercase">Old-Cool</span></div>
       <div className="flex gap-8"><Instagram className="w-5 h-5" /><Twitter className="w-5 h-5" /><Youtube className="w-5 h-5" /></div>
-      <div className="font-mono text-[10px] text-brand-muted uppercase tracking-widest">&copy; 2026 Old-Cool Media Collective.</div>
+      <div className="font-mono text-[10px] text-brand-muted uppercase tracking-widest text-center md:text-right space-y-1">
+        <div>&copy; 2026 Old-Cool Media Collective.</div>
+        <div>Powered by <a href="https://prikichilabs.com" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-brand-accent transition-colors">Prikichi Labs</a></div>
+      </div>
     </div>
   </footer>
 );
